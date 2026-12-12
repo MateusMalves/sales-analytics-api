@@ -1,0 +1,16 @@
+[project]
+name = "sales-analytics-api"
+version = "0.1.0"
+description = "Idempotent sales-order ingestion (JSON/CSV) with SQL analytics and a materialized daily-revenue summary (FastAPI + SQLAlchemy + Alembic)"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
